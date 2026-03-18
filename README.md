@@ -1,6 +1,4 @@
-# Welcome to Your Miaoda Project
-
-## Project Info
+# Welcome to Your Miaoda Projec
 
 ## Project Directory
 
